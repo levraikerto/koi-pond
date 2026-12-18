@@ -1,39 +1,47 @@
-# Koi Pond
+<p align="center">
+  <img src="banner.png" alt="koi pond: a tiny living pond for your Mac desktop" width="100%">
+</p>
 
-A koi pond clock for your Mac desktop. It sits on the desktop like Apple's widgets, snaps to the same grid, and follows your real weather, season and time of day.
+<p align="center">
+  <a href="../../releases/latest"><b>Download for Mac</b></a> · free
+  <br><br>
+  <img src="https://img.shields.io/badge/macOS-14%2B-24443F?style=flat-square" alt="macOS 14 or later">
+  <img src="https://img.shields.io/badge/Apple%20silicon%20%26%20Intel-yes-3E9188?style=flat-square" alt="Apple silicon and Intel">
+  <img src="https://img.shields.io/badge/price-free-EF6A2E?style=flat-square" alt="Free">
+</p>
 
-![Four ponds: spring, a summer night, autumn rain, winter ice](seasons.png)
+Koi Pond puts little koi ponds on your Mac desktop. Each one is a clock that sits right next to Apple's widgets, snaps to the same grid, and follows the real weather, season and time of day.
 
-## Download
-
-[Download the latest version](../../releases/latest) (free)
-
-Needs macOS 14 Sonoma or later. Works on Apple silicon and Intel Macs.
-
-## Install
-
-1. Download the zip, open it, and drag **Koi Pond** into your Applications folder.
-2. Open Koi Pond. macOS will say it can't check the app for malware. Click **Done**.
-3. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to Koi Pond. Confirm with your password.
-
-You only need to do this once. macOS asks because the app isn't signed with a paid Apple developer account yet.
+<p align="center">
+  <img src="seasons.png" alt="Four ponds: spring, a summer night, autumn rain, winter ice" width="100%">
+</p>
 
 ## What it does
 
-- **Lives on the desktop.** Ponds snap to the macOS widget grid and line up with Apple's widgets. Small, medium, large and extra large sizes.
-- **Follows your weather.** Rain makes ripples, snow falls, the pond freezes below zero, and the light changes from day to sunset to night.
+- **Lives on the desktop.** Ponds snap to the macOS widget grid and line up with Apple's widgets, in small, medium, large and extra large.
+- **Follows your weather.** Rain makes ripples, snow falls, the pond freezes below zero, and the light goes from day to sunset to night.
 - **Follows the seasons.** Cherry blossom in spring, lotus in summer, leaves in autumn, ice in winter. Special days have their own touches.
-- **Dream pond.** Pick your own season, weather and time of day instead of the real ones. Shuffle the lily pads, petals and branch until you like the layout.
-- **Customize everything.** Clock fonts and dial faces, text size and position, weather and date lines, which koi and how many, water color, lily pads, the branch.
-- **Light on your Mac.** Ponds slow down when another app is in front and stop when they can't be seen. No Dock icon.
+- **Dream ponds.** Pick your own season, weather and time of day instead of the real ones, and shuffle the lily pads, petals and branch until you like the layout.
+- **Make it yours.** Clock fonts and dial faces, text size and position, weather and date lines, which koi and how many, water colour, lily pads, the branch. Save your looks as styles.
+- **Light on your Mac.** Ponds slow down when another app is in front and stop when you can't see them. No Dock icon.
 
-![The Koi Pond window](app.png)
+<p align="center">
+  <img src="app.png" alt="The Koi Pond window" width="100%">
+</p>
+
+## Install
+
+1. Download the zip from [the latest release](../../releases/latest), open it, and drag **Koi Pond** into Applications.
+2. Open Koi Pond. macOS will say it can't check the app for malware: click **Done**.
+3. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Koi Pond and confirm with your password.
+
+You only do this once. macOS asks because the app isn't signed with a paid Apple developer account yet.
 
 ## Use
 
-- Click the Koi Pond icon in the menu bar to open the app, add ponds and change their look.
-- Drag a pond to move it. It snaps to the grid.
-- Right-click a pond for its size, style and other options.
+- Click the koi in the menu bar to open Koi Pond, add ponds and change their look.
+- Drag a pond to move it: it snaps to the grid.
+- Right-click a pond for its size, style and more.
 - Click the water to make ripples.
 
 ## Uninstall
