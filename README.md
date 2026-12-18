@@ -18,11 +18,12 @@ Koi Pond puts little koi ponds on your Mac desktop. Each one is a clock that sit
 
 ## What it does
 
-- **Lives on the desktop.** Ponds snap to the macOS widget grid and line up with Apple's widgets, in small, medium, large and extra large.
+- **Lives on the desktop.** Ponds snap to the macOS widget grid and line up with Apple's widgets, in small, medium, large and extra large. Koi Pond opens with your Mac.
 - **Follows your weather.** Rain makes ripples, snow falls, the pond freezes below zero, and the light goes from day to sunset to night.
 - **Follows the seasons.** Cherry blossom in spring, lotus in summer, leaves in autumn, ice in winter. Special days have their own touches.
-- **Dream ponds.** Pick your own season, weather and time of day instead of the real ones, and shuffle the lily pads, petals and branch until you like the layout.
-- **Make it yours.** Clock fonts and dial faces, text size and position, weather and date lines, which koi and how many, water colour, lily pads, the branch. Save your looks as styles.
+- **Custom ponds.** Pick your own season, weather and time of day instead of the real ones.
+- **Make it yours.** Clock fonts and dial faces, text size and position, weather and date lines, which koi and how many, water colour. Save your looks as styles.
+- **Your own garden.** Lily pads, a branch you can place anywhere, leaves, petals and visitors. Shuffle the layout until you like it.
 - **Light on your Mac.** Ponds slow down when another app is in front and stop when you can't see them. No Dock icon.
 
 <p align="center">
@@ -37,16 +38,18 @@ Koi Pond puts little koi ponds on your Mac desktop. Each one is a clock that sit
 
 You only do this once. macOS asks because the app isn't signed with a paid Apple developer account yet.
 
+**Updating:** quit Koi Pond from the menu bar, then replace the app in Applications with the new one. Your ponds and styles are kept.
+
 ## Use
 
-- Click the koi in the menu bar to open Koi Pond, add ponds and change their look.
+- Click the fish in the menu bar to open Koi Pond, add ponds and change their look.
 - Drag a pond to move it: it snaps to the grid.
 - Right-click a pond for its size, style and more.
 - Click the water to make ripples.
 
 ## Uninstall
 
-Quit Koi Pond from the menu bar and move it from Applications to the Trash.
+Quit Koi Pond from the menu bar and move it from Applications to the Trash. To stop it opening with your Mac without uninstalling, turn off **Open at login** in its Settings.
 
 ## Credits
 
