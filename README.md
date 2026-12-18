@@ -2,7 +2,7 @@
 
 A koi pond clock for your Mac desktop. It sits on the desktop like Apple's widgets, snaps to the same grid, and follows your real weather, season and time of day.
 
-![Four ponds: spring, a summer night, autumn rain, winter ice](images/seasons.png)
+![Four ponds: spring, a summer night, autumn rain, winter ice](seasons.png)
 
 ## Download
 
@@ -27,7 +27,7 @@ You only need to do this once. macOS asks because the app isn't signed with a pa
 - **Customize everything.** Clock fonts and dial faces, text size and position, weather and date lines, which koi and how many, water color, lily pads, the branch.
 - **Light on your Mac.** Ponds slow down when another app is in front and stop when they can't be seen. No Dock icon.
 
-![The Koi Pond window](images/app.png)
+![The Koi Pond window](app.png)
 
 ## Use
 
