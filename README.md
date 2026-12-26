@@ -27,7 +27,7 @@ Koi Pond puts little koi ponds on your Mac desktop. Each one is a clock that sit
 - **Light on your Mac.** Ponds slow down when another app is in front and stop when you can't see them. No Dock icon.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e0a8aa8b-a6af-4355-9499-48237ccc8ab1" alt="The Koi Pond window" width="100%">
+  <img src="https://github.com/user-attachments/assets/342245ee-f1ac-4a93-b4ce-e85a40a777d6" alt="Koi Pond with Preview wallpaper on" width="100%">
 </p>
 
 ## Install
